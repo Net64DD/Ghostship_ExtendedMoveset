@@ -1,0 +1,10 @@
+{
+    "name": "Extended Moveset",
+    "main": "build.gen",
+    "version": "1.03b",
+    "website": "https://sm64pc.info/downloads/patches/Extended.Moveset.v1.03b.sm64ex.patch",
+    "description": "Ports the Extended Moveset v1.03b patch: Spin Jump, Spin Pound, Ground Pound Jump, Roll, Roll Air, Wall Slide, and Ledge Parkour.",
+    "author": "Fazana (original patch), ported to Ghostship mod by @Lywx",
+    "license": "MIT",
+    "code-version": 1
+}
